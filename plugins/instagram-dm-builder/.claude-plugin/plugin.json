@@ -1,0 +1,10 @@
+{
+  "name": "instagram-dm-builder",
+  "version": "1.0.0",
+  "description": "Connie Opara's Instagram DM Builder (@learnwithconnie). Guides a non-coder through building their own Instagram DM automation app with Claude Code, on Cloudflare's free plan: comment to DM, keyword DMs, story replies and mentions, default replies and STOP opt-outs. Use when someone wants to build, set up, test or fix their own Instagram DM automation, replace a paid DM tool, connect a Meta app, or work out why their automation isn't replying.",
+  "author": {
+    "name": "Connie Opara (@learnwithconnie)"
+  },
+  "homepage": "https://github.com/connieopara/instagram-dm-builder",
+  "license": "MIT"
+}

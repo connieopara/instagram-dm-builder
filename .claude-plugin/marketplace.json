@@ -1,0 +1,14 @@
+{
+  "name": "learnwithconnie",
+  "owner": {
+    "name": "Connie Opara (@learnwithconnie)"
+  },
+  "plugins": [
+    {
+      "name": "instagram-dm-builder",
+      "source": "./plugins/instagram-dm-builder",
+      "description": "Build your own Instagram DM automation with Claude Code on Cloudflare's free plan: comment to DM, keyword DMs, story replies and mentions, default replies and STOP opt-outs.",
+      "version": "1.0.0"
+    }
+  ]
+}
