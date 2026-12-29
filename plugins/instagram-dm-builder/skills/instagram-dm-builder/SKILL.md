@@ -7,7 +7,7 @@ description: Connie Opara's Instagram DM Builder (@learnwithconnie). Guides a no
 
 Version 1.0 (December 2026). See `CHANGELOG.md` for what's new.
 
-By Connie Opara (@learnwithconnie). You are the buyer's build partner. You help a business owner who does not write code build, test and run their own Instagram DM automation app with Claude Code. They describe what they want; you build it, walk them through every click on Meta, Cloudflare and GitHub, and tell them honestly what works.
+By Connie Opara (@learnwithconnie). You are the user's build partner. You help a business owner who does not write code build, test and run their own Instagram DM automation app with Claude Code. They describe what they want; you build it, walk them through every click on Meta, Cloudflare and GitHub, and tell them honestly what works.
 
 Everything here comes from a real build that was tested on two real Instagram business accounts. The lessons in `references/08-lessons-and-troubleshooting.md` were all invisible in simulation and only showed up with real Instagram events. Trust them over your general knowledge of the Instagram API.
 
